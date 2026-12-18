@@ -16,7 +16,9 @@ export function StackSection() {
               The tools behind<br /><span>the work.</span>
             </FadeIn>
             <FadeIn as="p" className="stack-intro" delay={0.08} y={18}>
-              A growing technical toolkit covering frontend development, backend programming, databases, and software engineering.
+              Technologies and development tools I use to build
+              full-stack applications, develop REST APIs, manage
+              databases, and implement software solutions.
             </FadeIn>
           </div>
         </div>
@@ -43,7 +45,7 @@ export function StackSection() {
 
         <FadeIn className="learning-banner" y={18}>
           <span className="learning-icon"><BookOpen aria-hidden="true" size={20} /></span>
-          <span><small>CURRENTLY LEARNING</small><strong>Next.js<br/> Node.js / Express.js</strong></span>
+          <span><small>CURRENTLY LEARNING</small><strong>Next.js</strong></span>
           <span className="learning-note">Continuing to grow in full-stack development</span>
         </FadeIn>
       </div>

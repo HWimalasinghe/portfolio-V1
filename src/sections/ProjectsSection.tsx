@@ -9,15 +9,17 @@ export function ProjectsSection() {
         <div className="section-heading-row projects-heading-row">
           <FadeIn className="section-side-label" y={18}>
             <span className="section-index">03</span>
-            <span>ACADEMIC PROJECTS</span>
+            <span>SOFTWARE PROJECTS</span>
           </FadeIn>
           <div>
             <FadeIn as="h2" id="projects-title" className="section-title" y={24}>
               Built through<br /><span className="title-accent">practice.</span>
             </FadeIn>
             <FadeIn as="p" className="projects-intro" delay={0.08} y={18}>
-              A selection of academic projects demonstrating my experience with full-stack development, backend programming, 
-              booking workflows, and database integration.
+              A selection of projects showcasing my experience in
+              full-stack application development, backend engineering,
+              REST API development, database integration, and practical
+              software solutions.
             </FadeIn>
           </div>
         </div>

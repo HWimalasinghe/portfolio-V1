@@ -8,49 +8,92 @@ export type SkillGroup = {
   items: string[];
 };
 
+
 export const skillGroups: SkillGroup[] = [
   {
     number: "01",
     title: "Frontend",
-    description: "Building responsive and interactive user interfaces",
+    description: "Building responsive and interactive web interfaces",
     icon: Code2,
-    items: ["HTML5", "CSS3", "JavaScript", "React.js", "Tailwind CSS"],
+    items: [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "React.js",
+      "Tailwind CSS",
+      "TypeScript",
+    ],
   },
   {
     number: "02",
     title: "Backend",
-    description: "Developing server-side functionality and application logic",
+    description: "Developing server-side applications and RESTful services",
     icon: Server,
-    items: ["Java", "Spring Boot", "Node.js", "Express.js", "REST APIs", "JSP", "Java Servlets"],
+    items: [
+      "Java",
+      "Spring Boot",
+      "Node.js",
+      "Express.js",
+      "REST APIs",
+      "JSP",
+      "Java Servlets",
+    ],
   },
   {
     number: "03",
     title: "Databases",
-    description: "Relational and document data stores",
+    description: "Working with relational and document databases",
     icon: Database,
-    items: ["MySQL", "MongoDB"],
+    items: [
+      "MySQL",
+      "MongoDB",
+      "PostgreSQL",
+    ],
   },
   {
     number: "04",
     title: "Programming Languages",
-    description: "Languages used across academic and web development projects",
+    description: "Programming languages used in software development",
     icon: Braces,
-    items: ["Java", "JavaScript", "Python", "SQL"],
+    items: [
+      "Java",
+      "JavaScript",
+      "TypeScript",
+      "Python",
+      "SQL",
+    ],
   },
   {
     number: "05",
     title: "Developer Tools",
-    description: "Tools supporting development, testing, and collaboration",
+    description: "Tools for development, testing, and collaboration",
     icon: Terminal,
-    items: ["Git", "GitHub", "Postman", "Maven", "VS Code", "AI-Assisted Development"],
+    items: [
+      "Git",
+      "GitHub",
+      "Postman",
+      "Maven",
+      "VS Code",
+      "Electron",
+    ],
   },
   {
     number: "06",
     title: "Software Development Concepts",
-    description: "Understanding application structure, integration, and development practices",
+    description: "Understanding software architecture and engineering practices",
     icon: Layers3,
-    items: ["MVC Architecture", "Layered Architecture", "DB Design", "Object-Oriented Programming", "API Integration", "Version Control"],
+    items: [
+      "MVC Architecture",
+      "Layered Architecture",
+      "Database Design",
+      "Object-Oriented Programming",
+      "API Integration",
+      "Authentication & Authorization",
+      "Microservices",
+      "Version Control",
+    ],
   },
 ];
+
 
 export const interests = ["REST APIs", "Microservices", "AI/ML"];
