@@ -35,10 +35,23 @@ export function ClosingSection() {
               </FadeIn>
             );
           })}
+
+          <div className="cv-download">
+          <a
+            className="button button-primary"
+            href={`${import.meta.env.BASE_URL}Harindu_Wimalasinghe_CV.pdf`}
+            download="Harindu_Wimalasinghe_CV.pdf"
+          >
+            Download My CV <ArrowUpRight size={17} />
+          </a>
+        </div>
         </div>
 
         <div className="closing-bottom contact-bottom">
-          <p>Harindu Hirumal Amaranath Wimalasinghe<br />Information Technology Undergraduate · SLIIT</p>
+          <p>
+          © 2026 Harindu Hirumal Wimalasinghe.
+          All rights reserved.
+          <br />Information Technology Undergraduate · SLIIT</p>
           <a className="back-to-top" href="#top">Back to top <ArrowUpRight aria-hidden="true" size={18} /></a>
         </div>
       </div>

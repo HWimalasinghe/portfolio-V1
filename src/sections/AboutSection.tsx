@@ -30,14 +30,13 @@ export function AboutSection() {
             Building ideas<br />into applications.
           </FadeIn>
           <FadeIn as="p" className="about-copy" delay={0.08} y={18}>
-            I'm an Information Technology undergraduate at SLIIT passionate about software 
-            development and building practical web applications. Through academic and personal 
-            projects, I've gained experience in frontend development, backend programming, REST API integration, 
-            database management, and application design.<br/>
+            
+            I'm an Information Technology undergraduate at Sri Lanka Institute of Information Technology (SLIIT), with a strong interest in Software Engineering and Full-Stack Development.
+            <br/>
+            I enjoy building practical software applications using technologies such as React.js, Java, Spring Boot, Node.js, and MySQL. Through academic and practical projects, I've gained experience developing responsive user interfaces, implementing REST APIs, managing databases, and building backend application functionality.
+            <br/>
+            I'm continuously improving my technical skills, exploring modern development practices, and looking for opportunities to contribute to real-world software projects while growing as a Software Engineer.
 
-            I enjoy solving technical problems, exploring new technologies, 
-            and turning requirements into functional software solutions. 
-            I'm continuously developing my skills through hands-on projects and collaborative development.
           </FadeIn>
 
           <FadeIn className="education-card" delay={0.12} y={18}>

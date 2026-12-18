@@ -1,4 +1,9 @@
-import { ArrowDownRight, ArrowUpRight, Code2 } from "lucide-react";
+import {
+  ArrowDownRight,
+  ArrowUpRight,
+  Code2,
+  Download,
+} from "lucide-react";
 import { FadeIn } from "../components/FadeIn";
 
 const navigation = [
@@ -52,10 +57,19 @@ export function HeroSection() {
 
           <FadeIn className="hero-actions" delay={0.22} y={16}>
             <a className="button button-primary" href="#projects">
-              View academic projects <ArrowDownRight aria-hidden="true" size={18} />
+              View projects <ArrowDownRight aria-hidden="true" size={18} />
             </a>
+
             <a className="button button-secondary" href="#contact">
               Contact me <ArrowUpRight aria-hidden="true" size={17} />
+            </a>
+
+            <a
+              className="button button-secondary"
+              href={`${import.meta.env.BASE_URL}Harindu_Wimalasinghe_CV.pdf`}
+              download="Harindu_Wimalasinghe_CV.pdf"
+            >
+              Download CV <Download aria-hidden="true" size={17} />
             </a>
           </FadeIn>
 

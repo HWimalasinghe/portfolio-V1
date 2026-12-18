@@ -1737,3 +1737,23 @@ a {
   outline: 2px solid var(--accent);
   outline-offset: 3px;
 }
+
+/* CV Download Button */
+
+.cv-download {
+  display: flex;
+  justify-content: center;
+  margin-top: 32px;
+}
+
+.cv-download .button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+@media (max-width: 760px) {
+  .cv-download {
+    margin-top: 24px;
+  }
+}
