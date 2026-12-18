@@ -5,6 +5,8 @@ export type PortfolioProject = {
   stack: string[];
   summary: string;
   features: string[];
+  githubUrl?: string;
+  liveUrl?: string;
 };
 
 export const projects: PortfolioProject[] = [
@@ -20,6 +22,7 @@ export const projects: PortfolioProject[] = [
       "Integrated frontend components with backend REST APIs.",
       "Designed database structures to manage users, guides, and booking information.",
     ],
+      githubUrl: "https://github.com/HWimalasinghe/CeylonGuide",
   },
   {
     number: "02",
@@ -33,6 +36,7 @@ export const projects: PortfolioProject[] = [
       "Implemented database operations to support the movie reservation workflow.",
       "Applied Java web development concepts to build a functional application.",
     ],
+    githubUrl: "https://github.com/HWimalasinghe/Movie-ticket-Booking.git"
   },
   {
     number: "03",
@@ -48,5 +52,6 @@ export const projects: PortfolioProject[] = [
       "Used Git and GitHub for collaborative development and version control.",
       "Documented and tested APIs using Swagger/OpenAPI and Postman.",
     ],
+    githubUrl: "https://github.com/HWimalasinghe/RideLink.git"
   },
 ];

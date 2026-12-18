@@ -1,4 +1,4 @@
-import { ArrowUpRight, Code2 } from "lucide-react";
+import { ArrowUpRight, Code2, Github, ExternalLink } from "lucide-react";
 import { FadeIn } from "../components/FadeIn";
 import { projects } from "../data/projects";
 
@@ -37,6 +37,35 @@ export function ProjectsSection() {
                   <ul className="project-tech-list" aria-label={`${project.name} technology stack`}>
                     {project.stack.map((technology) => <li key={technology}>{technology}</li>)}
                   </ul>
+                  <div className="project-links">
+                    {project.githubUrl && (
+                      <a
+                        href={project.githubUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="project-link"
+                        aria-label={`View ${project.name} source code on GitHub`}
+                      >
+                        <Github size={16} />
+                        <span>GitHub Repository</span>
+                        <ArrowUpRight size={15} />
+                      </a>
+                    )}
+
+                    {project.liveUrl && (
+                      <a
+                        href={project.liveUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="project-link"
+                        aria-label={`View live ${project.name} application`}
+                      >
+                        <ExternalLink size={16} />
+                        <span>Live Demo</span>
+                        <ArrowUpRight size={15} />
+                      </a>
+                    )}
+                  </div>
                 </div>
                 <ul className="project-features">
                   {project.features.map((feature) => <li key={feature}>{feature}</li>)}
